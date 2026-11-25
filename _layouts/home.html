@@ -1,0 +1,160 @@
+---
+layout: default
+---
+
+{% include base_path %}
+{% assign author = site.author %}
+
+<div class="ed-container ed-home">
+  <!-- Editorial Hero -->
+  <section class="ed-hero" aria-labelledby="ed-hero-heading">
+    <div class="ed-hero__main">
+      <div class="ed-eyebrow">
+        <span class="ed-eyebrow__sigil" aria-hidden="true">⊢</span>
+        <span>PhD student · NLP &amp; Neuro-Symbolic AI · Sheffield</span>
+      </div>
+
+      <h1 id="ed-hero-heading" class="ed-hero__title">
+        <span class="ed-hero__name-en">Jo-Ku Cheng</span>
+        <span class="ed-hero__name-zh" lang="zh-Hant">程若谷</span>
+        {% if author.pronouns %}
+          <span class="ed-hero__pronouns">{{ author.pronouns }}</span>
+        {% endif %}
+      </h1>
+
+      <div class="ed-hero__bio">
+        <p>
+          I am a first-year PhD student in the
+          <a href="https://sheffield.ac.uk/cs/research/groups/natural-language-processing">Natural Language Processing (NLP) Group</a>
+          at the <a href="https://sheffield.ac.uk/">University of Sheffield</a>, fortunate to be supervised by
+          <a href="https://www.marcovalentino.net/">Dr. Marco Valentino</a> and
+          <a href="https://nikosaletras.com/">Prof. Nikolaos Aletras</a>.
+        </p>
+        <p>
+          Prior to Sheffield, I earned my M.S. in Applied Mathematics from the
+          <a href="http://english.math.pku.edu.cn">School of Mathematical Sciences, Peking University</a>,
+          advised by <a href="https://www.math.pku.edu.cn/teachers/jwma/homepage/">Prof. Jinwen Ma</a>,
+          and my B.S. in Mathematics from Beijing Normal University. I am originally from Taichung, Taiwan, and grew up in Beijing.
+        </p>
+      </div>
+
+      <blockquote class="ed-postulate">
+        <span class="ed-postulate__label">Research Focus &ensp;·&ensp; Neural ↔ Symbolic</span>
+        <p>
+          Integrating <strong>neural and symbolic approaches</strong> within language models to enhance their
+          <em>reasoning capabilities</em>, <em>controllability</em>, and <em>interpretability</em>.
+        </p>
+      </blockquote>
+
+      <div class="ed-hero__actions">
+        {% if author.email %}
+          <a class="ed-pill ed-pill--primary" href="mailto:{{ author.email }}">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+            <span>{{ author.email }}</span>
+          </a>
+        {% endif %}
+        {% if author.googlescholar %}
+          <a class="ed-pill" href="{{ author.googlescholar }}" target="_blank" rel="noopener">
+            <i class="ai ai-google-scholar" aria-hidden="true"></i>
+            <span>Google Scholar</span>
+          </a>
+        {% endif %}
+        {% if author.linkedin %}
+          <a class="ed-pill" href="{{ author.linkedin }}" target="_blank" rel="noopener">
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
+            <span>LinkedIn</span>
+          </a>
+        {% endif %}
+        <a class="ed-pill ed-pill--ghost" href="{{ base_path }}/publications/">
+          <span>Publications →</span>
+        </a>
+      </div>
+    </div>
+
+    <aside class="ed-hero__portrait-col" aria-label="Portrait of Jo-Ku Cheng">
+      <figure class="ed-portrait-frame">
+        <span class="ed-reg ed-reg--tl" aria-hidden="true">+</span>
+        <span class="ed-reg ed-reg--tr" aria-hidden="true">+</span>
+        <span class="ed-reg ed-reg--bl" aria-hidden="true">+</span>
+        <span class="ed-reg ed-reg--br" aria-hidden="true">+</span>
+        <div class="ed-portrait-frame__img-wrap">
+          <img src="{{ base_path }}/images/{{ author.avatar | default: 'profile_pic.png' }}" alt="Jo-Ku Cheng" class="ed-portrait-frame__img" />
+        </div>
+        <figcaption class="ed-portrait-frame__caption">
+          <span class="ed-mono-tag">FIG. 01</span>
+          <span>Taichung → Beijing → Sheffield</span>
+        </figcaption>
+      </figure>
+    </aside>
+  </section>
+
+  <!-- Selected Research Threads -->
+  <section class="ed-section ed-threads" aria-labelledby="ed-threads-heading">
+    <div class="ed-section__head">
+      <span class="ed-section__index">§ 01</span>
+      <h2 id="ed-threads-heading" class="ed-section__title">Selected Research Threads</h2>
+      <a href="{{ base_path }}/projects/" class="ed-section__more">Explore full project notes →</a>
+    </div>
+
+    <div class="ed-threads__grid">
+      <article class="ed-thread-card">
+        <div class="ed-thread-card__meta">
+          <span class="ed-badge ed-badge--vermilion">arXiv 2026</span>
+          <span class="ed-mono-note">∀x · Formal Pre-Pretraining</span>
+        </div>
+        <h3 class="ed-thread-card__title">
+          <a href="{{ base_path }}/projects/#logic-before-language">Logic Before Language</a>
+        </h3>
+        <p class="ed-thread-card__desc">
+          Pre-pretraining language models on formal logical derivations fosters structural inductive biases, achieving 80% linguistic task accuracy with <strong>36B fewer tokens</strong> and strong compressibility at <strong>33% sparsity</strong>.
+        </p>
+        <div class="ed-thread-card__links">
+          <a href="https://arxiv.org/abs/2608.03930" target="_blank" rel="noopener">Paper ↗</a>
+          <a href="https://github.com/uos-nesy/DerivationTree" target="_blank" rel="noopener">Code ↗</a>
+          <a href="https://huggingface.co/datasets/jokucheng/DerivationTree" target="_blank" rel="noopener">Dataset ↗</a>
+        </div>
+      </article>
+
+      <article class="ed-thread-card">
+        <div class="ed-thread-card__meta">
+          <span class="ed-badge ed-badge--indigo">ACM MM 2025</span>
+          <span class="ed-mono-note">◯ · Multimodal Geometry</span>
+        </div>
+        <h3 class="ed-thread-card__title">
+          <a href="{{ base_path }}/projects/#geouni">GeoUni</a>
+        </h3>
+        <p class="ed-thread-card__desc">
+          A unified multimodal geometry expert capable of solving geometry problems, synthesizing precise diagrams via topo-structural tokenization (Geo-MAGVIT), and generating curriculum-aligned questions.
+        </p>
+        <div class="ed-thread-card__links">
+          <a href="https://dl.acm.org/doi/10.1145/3746027.3754965" target="_blank" rel="noopener">Paper ↗</a>
+          <a href="https://github.com/chengruogu0915/GeoUni" target="_blank" rel="noopener">Project ↗</a>
+          <a href="https://www.youtube.com/watch?v=aEnqwphj1Hw" target="_blank" rel="noopener">Video ↗</a>
+        </div>
+      </article>
+
+      <article class="ed-thread-card">
+        <div class="ed-thread-card__meta">
+          <span class="ed-badge ed-badge--ochre">ICASSP 2025</span>
+          <span class="ed-mono-note">△ · Diagram Formalization</span>
+        </div>
+        <h3 class="ed-thread-card__title">
+          <a href="{{ base_path }}/projects/#dfe-gps">DFE-GPS &amp; SynthGeo228K</a>
+        </h3>
+        <p class="ed-thread-card__desc">
+          Bridging visual geometric diagrams and formal languages with synthetic data scaling, reaching <strong>82.38% accuracy</strong> on FormalGeo7k and outperforming much larger frontier models.
+        </p>
+        <div class="ed-thread-card__links">
+          <a href="https://ieeexplore.ieee.org/document/10889286" target="_blank" rel="noopener">Paper ↗</a>
+          <a href="https://github.com/zezeze97/DFE-GPS" target="_blank" rel="noopener">Code ↗</a>
+          <a href="https://huggingface.co/datasets/JO-KU/SynthGeo228K" target="_blank" rel="noopener">Dataset ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Main Markdown Content (News Chronicle) -->
+  <section class="ed-section ed-home-content">
+    {{ content }}
+  </section>
+</div>

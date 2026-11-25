@@ -1,23 +1,57 @@
 ---
 layout: archive
-title: "Other Than Research"
+title: "Beyond Research"
+section_num: "§ 05"
+rubric: "Life Off the Chalkboard"
+subtitle: "Life as a cat mom to two Beijing rescues, balanced with time in the boxing ring and under the barbell."
 permalink: /other-than-research/
-author_profile: true
+author_profile: false
 ---
 
-I am also a mom to two cats whom I adopted in Beijing. The boy is called Sammy; the girl is called Perry (a.k.a. Kedi Perry in Turkish).
+<p>
+  Outside of formal proofs and language models, I am a proud mom to two cats whom I adopted in Beijing.
+  The boy is <strong>Sammy</strong>, and the girl is <strong>Perry</strong> (affectionately known as <em>Kedi Perry</em> in Turkish—“kedi” means cat!).
+</p>
 
-<div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin-top: 1.5rem;">
-  <figure style="flex: 1 1 280px; margin: 0; text-align: center;">
-    <img src="/images/sammy.jpg" alt="Sammy wearing a red scarf" style="width: 100%; max-width: 440px; border-radius: 8px;" />
-    <figcaption style="margin-top: 0.5rem;"><strong>Sammy</strong></figcaption>
+<div class="ed-cats-grid">
+  <figure class="ed-polaroid">
+    <div class="ed-polaroid__img-wrap">
+      <img src="/images/sammy.jpg" alt="Sammy wearing a festive red scarf" class="ed-polaroid__img" data-lightbox="/images/sammy.jpg" data-caption="Sammy — adopted in Beijing" />
+    </div>
+    <figcaption>
+      <div class="ed-polaroid__caption">
+        <span class="ed-polaroid__name">Sammy</span>
+        <span class="ed-polaroid__tag">招财 · The Boy</span>
+      </div>
+      <p class="ed-polaroid__note">Adopted in Beijing · Always camera-ready in his festive red knit scarf.</p>
+    </figcaption>
   </figure>
-  <figure style="flex: 1 1 280px; margin: 0; text-align: center;">
-    <img src="/images/perry.jpg" alt="Perry wearing a red scarf" style="width: 100%; max-width: 440px; border-radius: 8px;" />
-    <figcaption style="margin-top: 0.5rem;"><strong>Perry</strong></figcaption>
+
+  <figure class="ed-polaroid">
+    <div class="ed-polaroid__img-wrap">
+      <img src="/images/perry.jpg" alt="Perry wearing a festive red scarf" class="ed-polaroid__img" data-lightbox="/images/perry.jpg" data-caption="Perry (a.k.a. Kedi Perry)" />
+    </div>
+    <figcaption>
+      <div class="ed-polaroid__caption">
+        <span class="ed-polaroid__name">Perry</span>
+        <span class="ed-polaroid__tag">进宝 · Kedi Perry</span>
+      </div>
+      <p class="ed-polaroid__note">Adopted in Beijing · Bright-eyed calico-tabby explorer.</p>
+    </figcaption>
   </figure>
 </div>
 
-## Sports
+<h2>Sports &amp; Training</h2>
 
-🥊🏋️ I enjoy sports. I do [boxing](/images/boxing.png) and [CrossFit](/images/weight.png).
+<div class="ed-sports-card">
+  <p>
+    🥊 🏋️ To recharge after research, I love high-energy training—especially
+    <a href="/images/boxing.png" data-lightbox="/images/boxing.png" data-caption="Boxing session">boxing</a>
+    and
+    <a href="/images/weight.png" data-lightbox="/images/weight.png" data-caption="CrossFit &amp; weightlifting">CrossFit</a>.
+  </p>
+  <div class="ed-sports-actions">
+    <a class="ed-pill" href="/images/boxing.png" data-lightbox="/images/boxing.png" data-caption="Boxing session">🥊 View Boxing Photo</a>
+    <a class="ed-pill" href="/images/weight.png" data-lightbox="/images/weight.png" data-caption="CrossFit &amp; weightlifting">🏋️ View CrossFit Photo</a>
+  </div>
+</div>

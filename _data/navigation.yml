@@ -1,23 +1,20 @@
-# The following is the order of the links in the header of the website.
-#
-# Changing the order here will adjust the order and you can also add additional
-# links. Removing a link prevents it from showing in the header, but does not
-# prevent it from being included in the site.
+# Primary navigation links in the editorial header
 
-main:  
-  - title: "Education"
-    url: /education/
-    #url: /files/cv.pdf
+main:
+  - title: "About"
+    url: /
 
   - title: "Publications"
     url: /publications/
-    #url: https://scholar.google.com/citations?user=ipNGWkEAAAAJ
 
   - title: "Projects"
     url: /projects/
 
+  - title: "Education"
+    url: /education/
+
   - title: "Activities"
     url: /activities/
 
-  - title: "Other Than Research"
+  - title: "Beyond Research"
     url: /other-than-research/

@@ -2,23 +2,23 @@
 layout: default
 ---
 
-{% if page.header.overlay_color or page.header.overlay_image or page.header.image %}
-  {% include page__hero.html %}
-{% endif %}
+{% include base_path %}
 
-{% if page.url != "/" and site.breadcrumbs %}
-  {% unless paginator %}
-    {% include breadcrumbs.html %}
-  {% endunless %}
-{% endif %}
-
-<div id="main" role="main">
-  {% include sidebar.html %}
-
-  <div class="archive">
+<article class="ed-container ed-subpage">
+  <header class="ed-page-header">
+    <div class="ed-page-header__eyebrow">
+      <span class="ed-section__index">{{ page.section_num | default: "§" }}</span>
+      <span>{{ page.rubric | default: "Jo-Ku Cheng" }}</span>
+    </div>
     {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
+      <h1 class="ed-page-header__title">{{ page.title }}</h1>
     {% endunless %}
+    {% if page.subtitle %}
+      <p class="ed-page-header__subtitle">{{ page.subtitle }}</p>
+    {% endif %}
+  </header>
+
+  <div class="ed-prose ed-archive-body">
     {{ content }}
   </div>
-</div>
+</article>

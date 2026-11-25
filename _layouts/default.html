@@ -5,27 +5,28 @@ layout: compress
 {% include base_path %}
 
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js ed-theme">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body class="ed-body{% if page.layout == 'home' %} is-home{% else %} is-subpage{% endif %}">
+    <a class="ed-skip-link" href="#main-content">Skip to content</a>
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
 
-    {{ content }}
+    <main id="main-content" class="ed-main" role="main">
+      {{ content }}
+    </main>
 
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
+    <footer class="ed-footer-wrap" role="contentinfo">
+      {% include footer/custom.html %}
+      {% include footer.html %}
+    </footer>
 
     {% include scripts.html %}
-
+    <script src="{{ base_path }}/assets/js/editorial-interactive.js" defer></script>
   </body>
 </html>

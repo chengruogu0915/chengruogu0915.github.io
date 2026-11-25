@@ -1,39 +1,193 @@
 ---
 layout: archive
 title: "Publications"
+section_num: "§ 01"
+rubric: "Bibliography & Preprints"
+subtitle: "Research on neuro-symbolic pre-training, formal and geometric reasoning, and preference alignment in language models."
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<div class="ed-pub-toolbar">
+  <div class="ed-pub-filters" role="group" aria-label="Filter publications">
+    <button type="button" class="ed-filter-btn is-active" data-pub-filter="all">All (10)</button>
+    <button type="button" class="ed-filter-btn" data-pub-filter="first">First / Co-First (4)</button>
+    <button type="button" class="ed-filter-btn" data-pub-filter="reasoning">Reasoning &amp; LLMs (7)</button>
+    <button type="button" class="ed-filter-btn" data-pub-filter="multimodal">Multimodal &amp; Vision (5)</button>
+  </div>
 
-<h2>2026</h2>
-<ul>
-  <li><strong>Jo-Ku Cheng</strong>, Nikolaos Aletras, Marco Valentino. <em>Logic Before Language: Pre-pretraining on Formal Derivations Fosters Skill Acquisition and Compressibility.</em> arXiv preprint, 2026. <a href="https://arxiv.org/abs/2608.03930">[paper]</a></li>
-  <li>Jinwen Ma, <strong>Jo-Ku Cheng</strong>, Jingyang Deng. <em>Challenges and Developments of Large Language Models for Mathematical Computation, Reasoning and Specialization.</em> Chapter 1 in <em>The Societal Benefits of AI Interventions and Intelligent Technology</em>, edited by Joan Lu and Qiang Xu. Cambridge Scholars Publishing, 2026. <a href="https://books.google.co.uk/books?id=tKHYEQAAQBAJ">[book]</a></li>
-</ul>
+  {% if site.author.googlescholar %}
+    <a href="{{ site.author.googlescholar }}" class="ed-pill" target="_blank" rel="noopener">
+      <i class="ai ai-google-scholar" aria-hidden="true"></i>
+      <span>Google Scholar ↗</span>
+    </a>
+  {% endif %}
+</div>
 
-<h2>2025</h2>
-<ul>
-  <li>Jingyang Deng<sup>*</sup>, Ran Chen<sup>*</sup>, <strong>Jo-Ku Cheng</strong>, Jinwen Ma. <em>Beyond Binary Preferences: Semi-Online Label-Free GRACE-KTO with Group-Wise Adaptive Calibration for High-Quality Long-Text Generation.</em> Findings of EMNLP 2025. <a href="https://aclanthology.org/2025.findings-emnlp.951/">[paper]</a></li>
-  <li><strong>Jo-Ku Cheng</strong><sup>*</sup>, Zeren Zhang<sup>*</sup>, Ran Chen, Jingyang Deng, Ziran Qin, Jinwen Ma. <em>GeoUni: A Unified Model for Generating Geometry Diagrams, Problems and Problem Solutions.</em> ACM MM 2025. <a href="https://dl.acm.org/doi/10.1145/3746027.3754965">[paper]</a></li>
-  <li>Jingyang Deng<sup>*</sup>, Ran Chen<sup>*</sup>, <strong>Jo-Ku Cheng</strong>, Jinwen Ma. <em>SOAEsV2-7B/72B: Full-Pipeline Optimization for State-Owned Enterprise LLMs via Continual Pre-Training, Domain-Progressive SFT and Distillation-Enhanced Speculative Decoding.</em> ICIC 2025. <a href="https://link.springer.com/chapter/10.1007/978-981-96-9994-0_36">[paper]</a></li>
-  <li>Jingyang Deng, Zeren Zhang, <strong>Jo-Ku Cheng</strong>, Jinwen Ma. <em>Enhancing Large Language Models on Domain-specific Tasks: A Novel Training Strategy via Domain Adaptation and Preference Alignment.</em> ICASSP 2025. <a href="https://ieeexplore.ieee.org/abstract/document/10890050/">[paper]</a></li>
-  <li>Zeren Zhang<sup>*</sup>, Haibo Qin<sup>*</sup>, Jiayu Huang, <strong>Jo-Ku Cheng</strong>, Yixin Li, Hui Lin, Yitao Duan, Jinwen Ma. <em>SwapTalk: Audio-Driven Talking Face Generation with One-Shot Customization in Latent Space.</em> ICASSP 2025. <a href="https://ieeexplore.ieee.org/document/10889186">[paper]</a></li>
-  <li>Zeren Zhang<sup>*</sup>, <strong>Jo-Ku Cheng</strong><sup>*</sup>, Jingyang Deng, Lu Tian, Jinwen Ma, Ziran Qin, Xiaokai Zhang, Na Zhu, Tuo Leng. <em>Diagram Formalization Enhanced Multi-modal Geometry Problem Solver.</em> ICASSP 2025. <a href="https://ieeexplore.ieee.org/document/10889286">[paper]</a></li>
-</ul>
+<div class="ed-pub-year-group">
+  <div class="ed-pub-year">2026 <span>2 works</span></div>
+  <ul class="ed-pub-list">
+    <li class="ed-pub-item" data-tags="first reasoning">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--vermilion">arXiv Preprint</span>
+        <span class="ed-mono-note">Formal Pre-Pretraining</span>
+      </div>
+      <h3 class="ed-pub-item__title">Logic Before Language: Pre-pretraining on Formal Derivations Fosters Skill Acquisition and Compressibility</h3>
+      <p class="ed-pub-item__authors">
+        <span class="ed-me">Jo-Ku Cheng</span>, Nikolaos Aletras, Marco Valentino
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://arxiv.org/abs/2608.03930" target="_blank" rel="noopener">Paper ↗</a>
+        <a href="https://github.com/uos-nesy/DerivationTree" target="_blank" rel="noopener">Code ↗</a>
+        <a href="https://huggingface.co/datasets/jokucheng/DerivationTree" target="_blank" rel="noopener">Dataset ↗</a>
+      </div>
+    </li>
 
-<h2>2024</h2>
-<ul>
-  <li>Ran Chen<sup>*</sup>, <strong>Jo-Ku Cheng</strong><sup>*</sup>, Jinwen Ma. <em>A Fusion Framework of Whitespace Smear Cutting and Swin Transformer for Document Layout Analysis.</em> ICIC 2024. <a href="https://link.springer.com/chapter/10.1007/978-981-97-5597-4_29">[paper]</a></li>
-</ul>
+    <li class="ed-pub-item" data-tags="reasoning">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--ochre">Book Chapter · Cambridge Scholars</span>
+        <span class="ed-mono-note">Mathematical LLMs</span>
+      </div>
+      <h3 class="ed-pub-item__title">Challenges and Developments of Large Language Models for Mathematical Computation, Reasoning and Specialization</h3>
+      <p class="ed-pub-item__authors">
+        Jinwen Ma, <span class="ed-me">Jo-Ku Cheng</span>, Jingyang Deng · <em>Chapter 1 in The Societal Benefits of AI Interventions and Intelligent Technology</em> (eds. Joan Lu &amp; Qiang Xu)
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://books.google.co.uk/books?id=tKHYEQAAQBAJ" target="_blank" rel="noopener">Book ↗</a>
+      </div>
+    </li>
+  </ul>
+</div>
 
-<h2>2022</h2>
-<ul>
-  <li>Mengyu Tan<sup>*</sup>, Wentao Chao<sup>*</sup>, <strong>Jo-Ku Cheng</strong>, Mo Zhou, Yiwen Ma, Xinyi Jiang, Jianping Ge, Lian Yu, Limin Feng. <em>Animal Detection and Classification from Camera Trap Images Using Different Mainstream Object Detection Architectures.</em> Animals, 2022. <a href="https://www.mdpi.com/2076-2615/12/15/1976">[paper]</a></li>
-</ul>
+<div class="ed-pub-year-group">
+  <div class="ed-pub-year">2025 <span>6 papers</span></div>
+  <ul class="ed-pub-list">
+    <li class="ed-pub-item" data-tags="reasoning">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--vermilion">Findings of EMNLP 2025</span>
+        <span class="ed-mono-note">Preference Alignment</span>
+      </div>
+      <h3 class="ed-pub-item__title">Beyond Binary Preferences: Semi-Online Label-Free GRACE-KTO with Group-Wise Adaptive Calibration for High-Quality Long-Text Generation</h3>
+      <p class="ed-pub-item__authors">
+        Jingyang Deng<sup>*</sup>, Ran Chen<sup>*</sup>, <span class="ed-me">Jo-Ku Cheng</span>, Jinwen Ma
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://aclanthology.org/2025.findings-emnlp.951/" target="_blank" rel="noopener">Paper ↗</a>
+      </div>
+    </li>
 
-<p><small><sup>*</sup> Equal contribution.</small></p>
+    <li class="ed-pub-item" data-tags="first reasoning multimodal">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--indigo">ACM MM 2025</span>
+        <span class="ed-mono-note">Unified Geometry Model</span>
+      </div>
+      <h3 class="ed-pub-item__title">GeoUni: A Unified Model for Generating Geometry Diagrams, Problems and Problem Solutions</h3>
+      <p class="ed-pub-item__authors">
+        <span class="ed-me">Jo-Ku Cheng</span><sup>*</sup>, Zeren Zhang<sup>*</sup>, Ran Chen, Jingyang Deng, Ziran Qin, Jinwen Ma
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://dl.acm.org/doi/10.1145/3746027.3754965" target="_blank" rel="noopener">Paper ↗</a>
+        <a href="https://github.com/chengruogu0915/GeoUni" target="_blank" rel="noopener">Project ↗</a>
+        <a href="https://www.youtube.com/watch?v=aEnqwphj1Hw" target="_blank" rel="noopener">Video ↗</a>
+      </div>
+    </li>
 
+    <li class="ed-pub-item" data-tags="reasoning">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--sage">ICIC 2025</span>
+        <span class="ed-mono-note">Domain LLM Pipeline</span>
+      </div>
+      <h3 class="ed-pub-item__title">SOAEsV2-7B/72B: Full-Pipeline Optimization for State-Owned Enterprise LLMs via Continual Pre-Training, Domain-Progressive SFT and Distillation-Enhanced Speculative Decoding</h3>
+      <p class="ed-pub-item__authors">
+        Jingyang Deng<sup>*</sup>, Ran Chen<sup>*</sup>, <span class="ed-me">Jo-Ku Cheng</span>, Jinwen Ma
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://link.springer.com/chapter/10.1007/978-981-96-9994-0_36" target="_blank" rel="noopener">Paper ↗</a>
+      </div>
+    </li>
+
+    <li class="ed-pub-item" data-tags="reasoning">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--indigo">ICASSP 2025</span>
+        <span class="ed-mono-note">Domain Adaptation</span>
+      </div>
+      <h3 class="ed-pub-item__title">Enhancing Large Language Models on Domain-Specific Tasks: A Novel Training Strategy via Domain Adaptation and Preference Alignment</h3>
+      <p class="ed-pub-item__authors">
+        Jingyang Deng, Zeren Zhang, <span class="ed-me">Jo-Ku Cheng</span>, Jinwen Ma
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://ieeexplore.ieee.org/abstract/document/10890050/" target="_blank" rel="noopener">Paper ↗</a>
+      </div>
+    </li>
+
+    <li class="ed-pub-item" data-tags="multimodal">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--indigo">ICASSP 2025</span>
+        <span class="ed-mono-note">Audio-Visual Generation</span>
+      </div>
+      <h3 class="ed-pub-item__title">SwapTalk: Audio-Driven Talking Face Generation with One-Shot Customization in Latent Space</h3>
+      <p class="ed-pub-item__authors">
+        Zeren Zhang<sup>*</sup>, Haibo Qin<sup>*</sup>, Jiayu Huang, <span class="ed-me">Jo-Ku Cheng</span>, Yixin Li, Hui Lin, Yitao Duan, Jinwen Ma
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://ieeexplore.ieee.org/document/10889186" target="_blank" rel="noopener">Paper ↗</a>
+      </div>
+    </li>
+
+    <li class="ed-pub-item" data-tags="first reasoning multimodal">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--indigo">ICASSP 2025</span>
+        <span class="ed-mono-note">Diagram Formalization</span>
+      </div>
+      <h3 class="ed-pub-item__title">Diagram Formalization Enhanced Multi-Modal Geometry Problem Solver</h3>
+      <p class="ed-pub-item__authors">
+        Zeren Zhang<sup>*</sup>, <span class="ed-me">Jo-Ku Cheng</span><sup>*</sup>, Jingyang Deng, Lu Tian, Jinwen Ma, Ziran Qin, Xiaokai Zhang, Na Zhu, Tuo Leng
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://ieeexplore.ieee.org/document/10889286" target="_blank" rel="noopener">Paper ↗</a>
+        <a href="https://github.com/zezeze97/DFE-GPS" target="_blank" rel="noopener">Code ↗</a>
+        <a href="https://huggingface.co/datasets/JO-KU/SynthGeo228K" target="_blank" rel="noopener">Dataset ↗</a>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<div class="ed-pub-year-group">
+  <div class="ed-pub-year">2024 <span>1 paper</span></div>
+  <ul class="ed-pub-list">
+    <li class="ed-pub-item" data-tags="first multimodal">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--sage">ICIC 2024</span>
+        <span class="ed-mono-note">Document Layout Analysis</span>
+      </div>
+      <h3 class="ed-pub-item__title">A Fusion Framework of Whitespace Smear Cutting and Swin Transformer for Document Layout Analysis</h3>
+      <p class="ed-pub-item__authors">
+        Ran Chen<sup>*</sup>, <span class="ed-me">Jo-Ku Cheng</span><sup>*</sup>, Jinwen Ma
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://link.springer.com/chapter/10.1007/978-981-97-5597-4_29" target="_blank" rel="noopener">Paper ↗</a>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<div class="ed-pub-year-group">
+  <div class="ed-pub-year">2022 <span>1 paper</span></div>
+  <ul class="ed-pub-list">
+    <li class="ed-pub-item" data-tags="multimodal">
+      <div class="ed-pub-item__top">
+        <span class="ed-badge ed-badge--ochre">Animals · Best Paper Award</span>
+        <span class="ed-mono-note">Ecological Computer Vision</span>
+      </div>
+      <h3 class="ed-pub-item__title">Animal Detection and Classification from Camera Trap Images Using Different Mainstream Object Detection Architectures</h3>
+      <p class="ed-pub-item__authors">
+        Mengyu Tan<sup>*</sup>, Wentao Chao<sup>*</sup>, <span class="ed-me">Jo-Ku Cheng</span>, Mo Zhou, Yiwen Ma, Xinyi Jiang, Jianping Ge, Lian Yu, Limin Feng
+      </p>
+      <div class="ed-pub-item__links">
+        <a href="https://www.mdpi.com/2076-2615/12/15/1976" target="_blank" rel="noopener">Paper ↗</a>
+      </div>
+    </li>
+  </ul>
+</div>
+
+<p class="ed-mono-note"><sup>*</sup> Equal contribution.</p>

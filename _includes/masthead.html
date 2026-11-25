@@ -1,23 +1,62 @@
 {% include base_path %}
 
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+<header class="ed-masthead" role="banner">
+  <div class="ed-masthead__inner">
+    <a href="{{ base_path }}/" class="ed-brand" aria-label="{{ site.title }} Home">
+      <span class="ed-brand__emblem" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ed-knot-grad" x1="5" y1="6" x2="27" y2="26" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#4F46E5"/>
+              <stop offset="52%" stop-color="#7C3AED"/>
+              <stop offset="100%" stop-color="#0284C7"/>
+            </linearGradient>
+            <mask id="ed-knot-mask">
+              <rect width="32" height="32" fill="white"/>
+              <path d="M 16.00 14.00 L 17.01 14.04 L 18.00 14.15 L 18.98 14.33 L 19.93 14.58 L 20.85 14.90 L 21.72 15.28 L 22.53 15.72 L 23.29 16.21 L 23.98 16.75 L 24.59 17.33" stroke="black" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 12.84 20.06 L 12.34 19.19 L 11.92 18.28 L 11.56 17.34 L 11.28 16.40 L 11.07 15.44 L 10.94 14.50 L 10.89 13.56 L 10.92 12.65 L 11.01 11.77 L 11.18 10.93" stroke="black" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 19.50 19.48 L 18.98 20.35 L 18.41 21.17 L 17.78 21.95 L 17.10 22.66 L 16.38 23.32 L 15.62 23.90 L 14.84 24.42 L 14.04 24.85 L 13.23 25.21 L 12.42 25.48" stroke="black" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </mask>
+          </defs>
+          <path d="M 16.00 14.00 L 17.34 14.07 L 18.66 14.26 L 19.93 14.58 L 21.14 15.02 L 22.27 15.57 L 23.29 16.21 L 24.19 16.94 L 24.96 17.74 L 25.59 18.59 L 26.06 19.46 L 26.37 20.35 L 26.52 21.23 L 26.51 22.08 L 26.33 22.89 L 26.00 23.62 L 25.53 24.28 L 24.92 24.83 L 24.19 25.27 L 23.35 25.58 L 22.43 25.75 L 21.43 25.78 L 20.38 25.67 L 19.31 25.40 L 18.23 24.98 L 17.16 24.42 L 16.12 23.72 L 15.14 22.89 L 14.22 21.95 L 13.39 20.90 L 12.67 19.78 L 12.05 18.58 L 11.56 17.34 L 11.20 16.08 L 10.98 14.81 L 10.89 13.56 L 10.94 12.36 L 11.12 11.21 L 11.42 10.14 L 11.84 9.18 L 12.37 8.33 L 12.98 7.62 L 13.67 7.05 L 14.41 6.64 L 15.20 6.38 L 16.00 6.30 L 16.80 6.38 L 17.59 6.64 L 18.33 7.05 L 19.02 7.62 L 19.63 8.33 L 20.16 9.18 L 20.58 10.14 L 20.88 11.21 L 21.06 12.36 L 21.11 13.56 L 21.02 14.81 L 20.80 16.08 L 20.44 17.34 L 19.95 18.58 L 19.33 19.77 L 18.61 20.90 L 17.78 21.95 L 16.86 22.89 L 15.88 23.72 L 14.84 24.42 L 13.77 24.98 L 12.69 25.40 L 11.62 25.67 L 10.57 25.78 L 9.57 25.75 L 8.65 25.58 L 7.81 25.27 L 7.08 24.83 L 6.47 24.28 L 6.00 23.62 L 5.67 22.89 L 5.49 22.08 L 5.48 21.23 L 5.63 20.35 L 5.94 19.46 L 6.41 18.59 L 7.04 17.74 L 7.81 16.94 L 8.71 16.21 L 9.73 15.57 L 10.86 15.02 L 12.07 14.58 L 13.34 14.26 L 14.66 14.07 Z" stroke="url(#ed-knot-grad)" stroke-width="2.05" stroke-linejoin="round" mask="url(#ed-knot-mask)"/>
+          <path d="M 16.00 14.00 L 17.01 14.04 L 18.00 14.15 L 18.98 14.33 L 19.93 14.58 L 20.85 14.90 L 21.72 15.28 L 22.53 15.72 L 23.29 16.21 L 23.98 16.75 L 24.59 17.33" stroke="url(#ed-knot-grad)" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 12.84 20.06 L 12.34 19.19 L 11.92 18.28 L 11.56 17.34 L 11.28 16.40 L 11.07 15.44 L 10.94 14.50 L 10.89 13.56 L 10.92 12.65 L 11.01 11.77 L 11.18 10.93" stroke="url(#ed-knot-grad)" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 19.50 19.48 L 18.98 20.35 L 18.41 21.17 L 17.78 21.95 L 17.10 22.66 L 16.38 23.32 L 15.62 23.90 L 14.84 24.42 L 14.04 24.85 L 13.23 25.21 L 12.42 25.48" stroke="url(#ed-knot-grad)" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="ed-brand__text">
+        <span class="ed-brand__en">Jo-Ku Cheng</span>
+        <span class="ed-brand__sep" aria-hidden="true">·</span>
+        <span class="ed-brand__zh" lang="zh-Hant">程若谷</span>
+      </span>
+    </a>
+
+    <button class="ed-nav-toggle" type="button" aria-expanded="false" aria-controls="ed-primary-nav" aria-label="Toggle navigation menu">
+      <span class="ed-nav-toggle__bar"></span>
+      <span class="ed-nav-toggle__bar"></span>
+    </button>
+
+    <nav id="ed-primary-nav" class="ed-nav" aria-label="Primary Navigation">
+      <ul class="ed-nav__list">
+        {% for link in site.data.navigation.main %}
+          {% if link.url contains 'http' %}
+            {% assign domain = '' %}
+          {% else %}
+            {% assign domain = base_path %}
+          {% endif %}
+          {% assign is_active = false %}
+          {% if link.url == '/' and page.url == '/' %}
+            {% assign is_active = true %}
+          {% elsif link.url != '/' and page.url contains link.url %}
+            {% assign is_active = true %}
+          {% endif %}
+          <li class="ed-nav__item">
+            <a href="{{ domain }}{{ link.url }}" class="ed-nav__link{% if is_active %} is-active{% endif %}"{% if is_active %} aria-current="page"{% endif %}>
+              {{ link.title }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
   </div>
-</div>
+</header>
