@@ -96,3 +96,14 @@ footer span { margin-right:auto }
 .ed-thread-card__links { display:flex; flex-wrap:wrap; gap:16px; margin-top:auto }
 .news-icon { margin-right:4px; white-space:nowrap }
 #links [aria-current] { color:var(--accent); text-decoration:underline; text-underline-offset:6px }
+.ed-thread-card__title img {
+  display:block;
+  width:100%;
+  height:clamp(150px,16vw,190px);
+  object-fit:contain;
+  padding:8px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  margin-bottom:16px;
+}
+.ed-thread-card__title a:is(:hover,:focus-visible) img { border-color:var(--accent) }
