@@ -94,3 +94,4 @@ footer span { margin-right:auto }
 .ed-thread-card__title { font:500 25px/1.2 var(--serif); margin:12px 0 }
 .ed-thread-card__desc { font-size:16px }
 .ed-thread-card__links { display:flex; flex-wrap:wrap; gap:16px; margin-top:auto }
+.news-icon { margin-right:4px; white-space:nowrap }
