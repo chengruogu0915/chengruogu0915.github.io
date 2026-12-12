@@ -1,99 +1,36 @@
----
-layout: default
----
-
-{% include base_path %}
-{% assign author = site.author %}
-
-<div class="ed-container ed-home">
-  <!-- Editorial Hero -->
-  <section class="ed-hero" aria-labelledby="ed-hero-heading">
-    <div class="ed-hero__main">
-      <div class="ed-eyebrow">
-        <span class="ed-eyebrow__sigil" aria-hidden="true">⊢</span>
-        <span>PhD student · NLP &amp; Neuro-Symbolic AI · Sheffield</span>
-      </div>
-
-      <h1 id="ed-hero-heading" class="ed-hero__title">
-        <span class="ed-hero__name-en">Jo-Ku Cheng</span>
-        <span class="ed-hero__name-zh" lang="zh-Hant">程若谷</span>
-        {% if author.pronouns %}
-          <span class="ed-hero__pronouns">{{ author.pronouns }}</span>
-        {% endif %}
-      </h1>
-
-      <div class="ed-hero__bio">
-        <p>
-          I am a first-year PhD student in the
-          <a href="https://sheffield.ac.uk/cs/research/groups/natural-language-processing">Natural Language Processing (NLP) Group</a>
-          at the <a href="https://sheffield.ac.uk/">University of Sheffield</a>, fortunate to be supervised by
-          <a href="https://www.marcovalentino.net/">Dr. Marco Valentino</a> and
-          <a href="https://nikosaletras.com/">Prof. Nikolaos Aletras</a>.
-        </p>
-        <p>
-          Prior to Sheffield, I earned my M.S. in Applied Mathematics from the
-          <a href="http://english.math.pku.edu.cn">School of Mathematical Sciences, Peking University</a>,
-          advised by <a href="https://www.math.pku.edu.cn/teachers/jwma/homepage/">Prof. Jinwen Ma</a>,
-          and my B.S. in Mathematics from Beijing Normal University. I am originally from Taichung, Taiwan, and grew up in Beijing.
-        </p>
-      </div>
-
-      <blockquote class="ed-postulate">
-        <span class="ed-postulate__label">Research Focus &ensp;·&ensp; Neural ↔ Symbolic</span>
-        <p>
-          Integrating <strong>neural and symbolic approaches</strong> within language models to enhance their
-          <em>reasoning capabilities</em>, <em>controllability</em>, and <em>interpretability</em>.
-        </p>
-      </blockquote>
-
-      <div class="ed-hero__actions">
-        {% if author.email %}
-          <a class="ed-pill ed-pill--primary" href="mailto:{{ author.email }}">
-            <i class="fas fa-envelope" aria-hidden="true"></i>
-            <span>{{ author.email }}</span>
-          </a>
-        {% endif %}
-        {% if author.googlescholar %}
-          <a class="ed-pill" href="{{ author.googlescholar }}" target="_blank" rel="noopener">
-            <i class="ai ai-google-scholar" aria-hidden="true"></i>
-            <span>Google Scholar</span>
-          </a>
-        {% endif %}
-        {% if author.linkedin %}
-          <a class="ed-pill" href="{{ author.linkedin }}" target="_blank" rel="noopener">
-            <i class="fab fa-linkedin" aria-hidden="true"></i>
-            <span>LinkedIn</span>
-          </a>
-        {% endif %}
-        <a class="ed-pill ed-pill--ghost" href="{{ base_path }}/publications/">
-          <span>Publications →</span>
-        </a>
-      </div>
-    </div>
-
-    <aside class="ed-hero__portrait-col" aria-label="Portrait of Jo-Ku Cheng">
-      <figure class="ed-portrait-frame">
-        <span class="ed-reg ed-reg--tl" aria-hidden="true">+</span>
-        <span class="ed-reg ed-reg--tr" aria-hidden="true">+</span>
-        <span class="ed-reg ed-reg--bl" aria-hidden="true">+</span>
-        <span class="ed-reg ed-reg--br" aria-hidden="true">+</span>
-        <div class="ed-portrait-frame__img-wrap">
-          <img src="{{ base_path }}/images/{{ author.avatar | default: 'profile_pic.png' }}" alt="Jo-Ku Cheng" class="ed-portrait-frame__img" />
-        </div>
-        <figcaption class="ed-portrait-frame__caption">
-          <span class="ed-mono-tag">FIG. 01</span>
-          <span>Taichung → Beijing → Sheffield</span>
-        </figcaption>
-      </figure>
-    </aside>
-  </section>
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="stylesheet" href="/assets/css/profile.css">
+  <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="Jo-Ku Cheng">
+</head>
+<body id="top">
+<a class="skip" href="#name">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Jo-Ku Cheng home">
+      <svg width="38" height="38" viewBox="-20 -20 40 40" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1.8">
+          <ellipse rx="18" ry="7"/><ellipse rx="18" ry="7" transform="rotate(60)"/><ellipse rx="18" ry="7" transform="rotate(120)"/>
+        </g><circle r="3" fill="currentColor"/>
+      </svg>Jo-Ku Cheng
+    </a>
+    <button aria-expanded="false" aria-controls="links" hidden>Menu</button>
+    <nav id="links" aria-label="Main">
+      {% for link in site.data.navigation.main %}<a href="{{ link.url }}">{{ link.title }}</a>{% endfor %}
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  {{ content }}
   <!-- Selected Research Threads -->
   <section class="ed-section ed-threads" aria-labelledby="ed-threads-heading">
     <div class="ed-section__head">
-      <span class="ed-section__index">§ 01</span>
       <h2 id="ed-threads-heading" class="ed-section__title">Selected Research Threads</h2>
-      <a href="{{ base_path }}/projects/" class="ed-section__more">Explore full project notes →</a>
+      <a href="/projects/" class="ed-section__more">Explore full project notes →</a>
     </div>
 
     <div class="ed-threads__grid">
@@ -103,7 +40,7 @@ layout: default
           <span class="ed-mono-note">∀x · Formal Pre-Pretraining</span>
         </div>
         <h3 class="ed-thread-card__title">
-          <a href="{{ base_path }}/projects/#logic-before-language">Logic Before Language</a>
+          <a href="/projects/#logic-before-language">Logic Before Language</a>
         </h3>
         <p class="ed-thread-card__desc">
           Pre-pretraining language models on formal logical derivations fosters structural inductive biases, achieving 80% linguistic task accuracy with <strong>36B fewer tokens</strong> and strong compressibility at <strong>33% sparsity</strong>.
@@ -121,7 +58,7 @@ layout: default
           <span class="ed-mono-note">◯ · Multimodal Geometry</span>
         </div>
         <h3 class="ed-thread-card__title">
-          <a href="{{ base_path }}/projects/#geouni">GeoUni</a>
+          <a href="/projects/#geouni">GeoUni</a>
         </h3>
         <p class="ed-thread-card__desc">
           A unified multimodal geometry expert capable of solving geometry problems, synthesizing precise diagrams via topo-structural tokenization (Geo-MAGVIT), and generating curriculum-aligned questions.
@@ -139,7 +76,7 @@ layout: default
           <span class="ed-mono-note">△ · Diagram Formalization</span>
         </div>
         <h3 class="ed-thread-card__title">
-          <a href="{{ base_path }}/projects/#dfe-gps">DFE-GPS &amp; SynthGeo228K</a>
+          <a href="/projects/#dfe-gps">DFE-GPS &amp; SynthGeo228K</a>
         </h3>
         <p class="ed-thread-card__desc">
           Bridging visual geometric diagrams and formal languages with synthetic data scaling, reaching <strong>82.38% accuracy</strong> on FormalGeo7k and outperforming much larger frontier models.
@@ -153,8 +90,26 @@ layout: default
     </div>
   </section>
 
-  <!-- Main Markdown Content (News Chronicle) -->
-  <section class="ed-section ed-home-content">
-    {{ content }}
-  </section>
-</div>
+</main>
+<footer class="wrap">
+  <span>© {{ site.time | date: '%Y' }} Jo-Ku Cheng</span>
+  <a href="/sitemap/">Sitemap</a><a href="/feed.xml">Feed</a><a href="#top">Back to top ↑</a>
+</footer>
+<script>
+  const menu = document.querySelector('button');
+  menu.hidden = false;
+  function toggleMenu(open) {
+    menu.setAttribute('aria-expanded', open);
+    menu.textContent = open ? 'Close' : 'Menu';
+  }
+  menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true');
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+      toggleMenu(false);
+      menu.focus();
+    }
+  });
+  document.querySelector('nav').onclick = () => toggleMenu(false);
+</script>
+</body>
+</html>
