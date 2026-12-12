@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: section
 title: "Beyond Research"
 section_num: "§ 05"
 rubric: "Life Off the Chalkboard"

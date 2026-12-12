@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: section
 title: "Education & Honors"
 section_num: "§ 03"
 rubric: "Academic Trajectory"

@@ -1,35 +1,11 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% include seo.html %}
-  <link rel="stylesheet" href="/assets/css/profile.css">
-  <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="Jo-Ku Cheng">
-</head>
-<body id="top">
-<a class="skip" href="#name">Skip to content</a>
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Jo-Ku Cheng home">
-      <svg width="38" height="38" viewBox="-20 -20 40 40" aria-hidden="true">
-        <g fill="none" stroke="currentColor" stroke-width="1.8">
-          <ellipse rx="18" ry="7"/><ellipse rx="18" ry="7" transform="rotate(60)"/><ellipse rx="18" ry="7" transform="rotate(120)"/>
-        </g><circle r="3" fill="currentColor"/>
-      </svg>Jo-Ku Cheng
-    </a>
-    <button aria-expanded="false" aria-controls="links" hidden>Menu</button>
-    <nav id="links" aria-label="Main">
-      {% for link in site.data.navigation.main %}<a href="{{ link.url }}">{{ link.title }}</a>{% endfor %}
-    </nav>
-  </div>
-</header>
-<main class="wrap">
-  {{ content }}
-  <!-- Selected Research Threads -->
+---
+layout: profile
+---
+{{ content }}
+  <!-- Selected Research -->
   <section class="ed-section ed-threads" aria-labelledby="ed-threads-heading">
     <div class="ed-section__head">
-      <h2 id="ed-threads-heading" class="ed-section__title">Selected Research Threads</h2>
+      <h2 id="ed-threads-heading" class="ed-section__title">Selected Research</h2>
       <a href="/projects/" class="ed-section__more">Explore full project notes →</a>
     </div>
 
@@ -89,27 +65,3 @@
       </article>
     </div>
   </section>
-
-</main>
-<footer class="wrap">
-  <span>© {{ site.time | date: '%Y' }} Jo-Ku Cheng</span>
-  <a href="/sitemap/">Sitemap</a><a href="/feed.xml">Feed</a><a href="#top">Back to top ↑</a>
-</footer>
-<script>
-  const menu = document.querySelector('button');
-  menu.hidden = false;
-  function toggleMenu(open) {
-    menu.setAttribute('aria-expanded', open);
-    menu.textContent = open ? 'Close' : 'Menu';
-  }
-  menu.onclick = () => toggleMenu(menu.getAttribute('aria-expanded') !== 'true');
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
-      toggleMenu(false);
-      menu.focus();
-    }
-  });
-  document.querySelector('nav').onclick = () => toggleMenu(false);
-</script>
-</body>
-</html>

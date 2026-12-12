@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: section
 title: "Projects"
 section_num: "§ 02"
 rubric: "Selected Systems & Datasets"

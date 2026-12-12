@@ -1,0 +1,62 @@
+.section-intro { margin:clamp(36px,5vw,72px) 0 38px }
+.section-intro h1 { font-size:clamp(36px,5vw,60px) }
+.section-intro p { max-width:760px; margin:16px 0 0; color:var(--muted); font-size:clamp(16px,1.6vw,19px) }
+.section-body { overflow-wrap:anywhere }
+.section-body h2 { margin:38px 0 20px; font-size:clamp(28px,3.3vw,38px); letter-spacing:-.035em }
+.section-body h3 { font:400 clamp(22px,2.2vw,27px)/1.27 var(--serif); letter-spacing:-.02em; margin:8px 0 }
+.section-body figure { margin:0 }
+.section-body img { display:block; width:100%; height:auto }
+.section-body figcaption { display:block; font-size:15px; color:var(--muted); margin-top:12px }
+.ed-pub-toolbar, .ed-pub-filters, .ed-pub-item__top, .ed-pub-item__links,
+.ed-proj-jump, .ed-proj-metrics, .ed-hero__actions, .ed-sports-actions {
+  display:flex; align-items:center; flex-wrap:wrap; gap:10px 14px
+}
+.ed-pub-toolbar { justify-content:space-between }
+.ed-filter-btn, .ed-pill, .ed-ctrl-btn {
+  color:var(--ink); font:500 15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:white; border:1px solid #d6cdc2; border-radius:9px; padding:10px 15px; cursor:pointer
+}
+.ed-filter-btn.is-active, .ed-pill--primary { color:white; background:var(--accent); border-color:var(--accent) }
+.ed-filter-btn:hover, .ed-pill:hover, .ed-ctrl-btn:hover { background:var(--ink); color:white; text-decoration:none }
+.ed-pub-year { display:flex; gap:16px; align-items:center; margin-top:34px; font:400 34px var(--serif) }
+.ed-pub-year:after { content:""; flex:1; border-top:1px solid var(--line) }
+.ed-pub-year span, .ed-mono-note, .ed-edu-card__note, .ed-award-card__org, .ed-polaroid__tag { color:var(--muted); font:400 15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif }
+.ed-pub-list { list-style:none; padding:0; margin:0 }
+.ed-pub-item { padding:24px 0 }
+.ed-pub-item + .ed-pub-item, .ed-edu-card, .ed-award-card, .ed-proj-card { border-top:1px solid var(--line) }
+.ed-pub-item__title { max-width:950px }
+.ed-pub-item__authors { font-size:16px; margin-bottom:10px; color:#485259 }
+.ed-me { font-weight:650; color:var(--ink) }
+.ed-pub-item__links a { color:var(--accent); font-size:15px; font-weight:500; text-decoration:none }
+.ed-pub-item__links a:hover { text-decoration:underline }
+.ed-badge, .ed-mono-tag, .ed-edu-card__years, .ed-award-card__year { color:var(--accent); font-size:15px; font-weight:550 }
+.ed-proj-card { margin-top:38px; padding:28px 0 0; scroll-margin-top:16px }
+.ed-proj-card h2 { display:block; margin:12px 0 20px; line-height:1.24; max-width:960px }
+.ed-proj-card h2:after { display:none }
+.ed-proj-metrics { color:var(--muted); font-size:15px; gap:6px 24px; margin-bottom:18px }
+.ed-metric-chip:before { content:"• "; color:var(--accent) }
+.ed-proj-card .ed-figure-plate { margin:30px auto; max-width:900px }
+.ed-figure-plate img, [data-lightbox] { cursor:zoom-in }
+.ed-proj-card ul { padding-left:22px }
+.ed-proj-card li { margin-bottom:10px }
+.ed-proj-card li::marker { color:var(--accent) }
+.ed-edu-card { display:grid; grid-template-columns:170px 1fr; padding:26px 0; gap:8px }
+.ed-edu-card h3 { margin:0 0 6px }
+.ed-edu-card p { margin:4px 0 }
+.ed-awards-grid, .ed-cats-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:26px 40px; margin-top:28px }
+.ed-award-card { padding-top:20px }
+.ed-polaroid__img { aspect-ratio:1; object-fit:cover; border-radius:16px }
+.ed-polaroid__name { font:26px var(--serif); color:var(--ink); margin-right:12px }
+.ed-lightbox { display:none; position:fixed; inset:0; background:#151a1ee8; z-index:10; padding:4vw }
+.ed-lightbox.is-open { display:grid; place-items:center }
+.ed-lightbox__dialog { max-width:100%; max-height:100%; overflow:auto }
+.ed-lightbox__img { display:block; max-height:75vh; max-width:100%; margin:auto; background:white }
+.ed-lightbox__bar { display:flex; justify-content:space-between; gap:16px; align-items:center; color:white; margin-top:16px; font-size:15px }
+.ed-lightbox__close { flex:none }
+@media(max-width:760px) {
+  .ed-edu-card, .ed-awards-grid, .ed-cats-grid { grid-template-columns:1fr }
+  .ed-pub-filters, .ed-proj-jump, .ed-hero__actions { gap:8px }
+  .ed-filter-btn, .ed-pill { font-size:14px; padding:10px }
+  .ed-pub-item__top { gap:4px 12px }
+  .section-body h2 { gap:10px }
+}

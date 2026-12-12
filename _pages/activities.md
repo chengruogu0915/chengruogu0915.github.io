@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: section
 title: "Academic Activities"
 section_num: "§ 04"
 rubric: "Community & Service"

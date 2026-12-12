@@ -1,0 +1,10 @@
+---
+layout: profile
+---
+<div class="section-intro">
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.subtitle %}<p>{{ page.subtitle | escape }}</p>{% endif %}
+</div>
+<div class="section-body">
+  {{ content }}
+</div>
