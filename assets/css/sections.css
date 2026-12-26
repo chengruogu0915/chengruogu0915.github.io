@@ -44,8 +44,9 @@
 .ed-edu-card h3 { margin:0 0 6px }
 .ed-edu-card p { margin:4px 0 }
 .ed-awards-grid, .ed-cats-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:26px 40px; margin-top:28px }
+.ed-cats-grid { align-items:start }
 .ed-award-card { padding-top:20px }
-.ed-polaroid__img { aspect-ratio:1; object-fit:cover; border-radius:16px }
+.ed-polaroid__img { border-radius:16px }
 .ed-polaroid__name { font:26px var(--serif); color:var(--ink); margin-right:12px }
 .ed-lightbox { display:none; position:fixed; inset:0; background:#151a1ee8; z-index:10; padding:4vw }
 .ed-lightbox.is-open { display:grid; place-items:center }

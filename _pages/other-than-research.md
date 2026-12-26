@@ -9,7 +9,7 @@ author_profile: false
 ---
 
 <p>
-  Outside of formal proofs and language models, I am a proud mom to two cats whom I adopted in Beijing.
+  Outside AI research, I am a proud mom to two cats whom I adopted in Beijing.
   The boy is <strong>Sammy</strong>, and the girl is <strong>Perry</strong> (affectionately known as <em>Kedi Perry</em> in Turkish—“kedi” means cat!).
 </p>
 
@@ -21,7 +21,7 @@ author_profile: false
     <figcaption>
       <div class="ed-polaroid__caption">
         <span class="ed-polaroid__name">Sammy</span>
-        <span class="ed-polaroid__tag">招财 · The Boy</span>
+        <span class="ed-polaroid__tag">分号 · The Boy</span>
       </div>
       <p class="ed-polaroid__note">Adopted in Beijing · Always camera-ready in his festive red knit scarf.</p>
     </figcaption>
@@ -34,7 +34,7 @@ author_profile: false
     <figcaption>
       <div class="ed-polaroid__caption">
         <span class="ed-polaroid__name">Perry</span>
-        <span class="ed-polaroid__tag">进宝 · Kedi Perry</span>
+        <span class="ed-polaroid__tag">括号 · Kedi Perry</span>
       </div>
       <p class="ed-polaroid__note">Adopted in Beijing · Bright-eyed calico-tabby explorer.</p>
     </figcaption>
