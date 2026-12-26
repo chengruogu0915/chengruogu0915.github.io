@@ -3,7 +3,6 @@ layout: section
 title: "Beyond Research"
 section_num: "§ 05"
 rubric: "Life Off the Chalkboard"
-subtitle: "Life as a cat mom to two Beijing rescues, balanced with time in the boxing ring and under the barbell."
 permalink: /other-than-research/
 author_profile: false
 ---
